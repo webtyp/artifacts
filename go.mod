@@ -8,7 +8,7 @@ require (
 	webtyp.com/files v0.0.4
 	webtyp.com/fmt v1.0.3
 	webtyp.com/json v0.5.40
-	webtyp.com/model v0.2.31
+	webtyp.com/model v0.2.32
 	webtyp.com/pwa v0.2.13
 	webtyp.com/weights v0.4.0
 )
